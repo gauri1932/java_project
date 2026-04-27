@@ -1,0 +1,12 @@
+target/
+*.class
+*.jar
+*.war
+*.zip
+apache-maven-*/
+maven.zip
+database.json
+access_logs.txt
+.idea/
+*.iml
+.vscode/
